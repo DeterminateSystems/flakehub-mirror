@@ -20,6 +20,11 @@ jobs:
             branch: nixos-26.05
             prefix: 0.2605.
             visibility: public
+          - name: DeterminateSystems/nixpkgs-26.11-chilled
+            repo: NixOS/nixpkgs
+            branch: nixos-26.11
+            prefix: 0.2611.
+            visibility: public
 
     runs-on: ubuntu-latest
     permissions:
